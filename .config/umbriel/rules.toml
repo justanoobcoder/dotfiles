@@ -77,6 +77,14 @@ match.app_id = "^org\\.keepassxc\\.KeePassXC$"
 default_scratchpad = "keepass"
 
 [[window_rule]]
+match.app_id = "^io\\.github\\.zidan44\\.MailCraft$"
+default_scratchpad = "mail"
+
+[[window_rule]]
+match.app_id = "rustidian"
+default_scratchpad = "note"
+
+[[window_rule]]
 match.app_id = "^Godot$"
 match.title = ".*\\(DEBUG\\)$"
 default_floating = true

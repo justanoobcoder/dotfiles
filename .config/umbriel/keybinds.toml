@@ -1,9 +1,16 @@
 [[scratchpad]]
 name = "keepass"
 
+[[scratchpad]]
+name = "mail"
+
+[[scratchpad]]
+name = "note"
+
 [keybinds]
 "Mod+Return" = { action = "spawn jotty --single-instance", repeat = false }
-"Mod+W" = { action = "spawn helium --enable-features=AcceleratedVideoDecodeLinuxGL,VaapiOnNvidiaGPUs --ignore-gpu-blocklist --use-gl=angle --use-angle=gl", repeat = false }
+# "Mod+W" = { action = "spawn helium --enable-features=AcceleratedVideoDecodeLinuxGL,VaapiOnNvidiaGPUs --ignore-gpu-blocklist --use-gl=angle --use-angle=gl", repeat = false }
+"Mod+W" = { action = "spawn Ladybird", repeat = false }
 "Mod+P" = { action = "spawn unda msg toggle launcher", repeat = false }
 "Mod+Shift+B" = { action = "spawn unda msg toggle bar", repeat = false }
 "Mod+Shift+Q" = { action = "spawn unda msg toggle session-menu", repeat = false }
@@ -72,6 +79,8 @@ name = "keepass"
 
 "Super+Shift+K" = "window-toggle-scratchpad keepass"
 "Super+K" = "scratchpad-toggle keepass"
+"Super+M" = "scratchpad-toggle mail"
+"Super+N" = "scratchpad-toggle note"
 
 "Mod+R" = "window-cycle-primary-extent-back"
 "Mod+F" = "window-toggle-maximize"
