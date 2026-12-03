@@ -16,8 +16,8 @@ repeat_delay = 300
 
 [input.mouse]
 natural_scroll = false
-accel_profile = "adaptive"
-sensitivity = 0.5
+accel_profile = "flat"
+sensitivity = 0.0
 
 [input.focus]
 follows_mouse = "off"
